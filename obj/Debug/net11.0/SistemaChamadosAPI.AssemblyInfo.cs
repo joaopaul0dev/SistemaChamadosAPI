@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaChamadosAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c61cd4312e1b8853cf00e57f203d3478a9d61c90")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66b4aaed08c992bf59be9cc3b767b30a3dee2193")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaChamadosAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaChamadosAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

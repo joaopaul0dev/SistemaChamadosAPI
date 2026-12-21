@@ -11,9 +11,9 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddOpenApi();
 
 var connectionString = builder.Configuration.GetConnectionString("AppDbConnectionString");
-var app = builder.Build();
 builder.Services.AddDbContext<AppDbContext>(options => options.UseMySql(connectionString,
 ServerVersion.AutoDetect(connectionString)));
+var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
