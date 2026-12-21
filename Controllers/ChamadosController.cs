@@ -22,16 +22,21 @@ namespace SistemaChamadosAPI.Controllers
         }
 
         [HttpPost]
-        public async Task<ActionResult> CreateChamado(Chamado chamado)
+        public async Task<ActionResult> PostChamado([FromBody] Chamado chamado)
         {
+            if(!ModelState.IsValid)
+            {
+                return BadRequest(ModelState);
+            }
             _appDbContext.Chamados.Add(chamado);
             await _appDbContext.SaveChangesAsync();
-            return Ok(chamado);
+            return Created("Personagem criado!",chamado);
         }
             
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Chamado>>> GetChamados()
         {
+            
             var chamados = await _appDbContext.Chamados.ToListAsync();
             return Ok(chamados);
         }
