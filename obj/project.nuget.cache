@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "JnGWGxN8wlk=",
+  "success": true,
+  "projectFilePath": "/home/archjp/Code/SistemaChamadosAPI/SistemaChamadosAPI.csproj",
+  "expectedPackageFiles": [
+    "/home/archjp/.nuget/packages/microsoft.aspnetcore.openapi/11.0.1/microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "/home/archjp/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
