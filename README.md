@@ -133,11 +133,3 @@ Excluir um chamado:
 ```bash
 curl -X DELETE http://localhost:5166/api/Chamados/1
 ```
-
-## Observações sobre as respostas atuais
-
-- O `POST` retorna `201 Created` com o chamado no corpo. No código atual, o valor do cabeçalho `Location` é a string literal `Personagem criado!`, e não a URL do chamado criado.
-- O `PUT` retorna `201 Created` com o chamado atualizado; não retorna `200 OK`.
-- Chamados inexistentes resultam em `404 Not Found` nas operações de consulta individual, atualização e exclusão.
-- A documentação Swagger/OpenAPI é habilitada somente quando o ambiente é `Development`.
-- A API não configura autenticação ou autorização de acesso aos endpoints.
